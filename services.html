@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Prime Architecture And Design</title>
+    <meta name="description" content="Comprehensive architectural services: Architectural Design, Interior Design, 3D Visualization, Planning & Consultation by Prime Architecture.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .service-hero { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1558618047-3c8c76ca6e91?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80'); }
+        .service-card.featured { border-top: 5px solid var(--gold); }
+        .service-card.featured::before { content: 'Featured Service'; position: absolute; top: 20px; right: 20px; background: var(--gold); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+        .feature-item { display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; }
+        .process-steps { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem; }
+        .step { flex: 1; min-width: 200px; text-align: center; padding: 2rem; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); position: relative; }
+        .step-number { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); width: 40px; height: 40px; background: var(--gold); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Prime Architecture</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link active">Services</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero service-hero">
+        <div class="hero-content">
+            <h1>Our Services</h1>
+            <p>Comprehensive architectural solutions from concept to completion. Expertise across residential, commercial, and interior projects with cutting-edge design technology.</p>
+        </div>
+    </section>
+
+    <!-- Architectural Design -->
+    <section class="section ">
+        <div class="container">
+            <div class="grid">
+                <div class="card service-card featured" style="position: relative;">
+                    <i class="fas fa-drafting-compass card-icon"></i>
+                    <h3>Architectural Design</h3>
+                    <p>Complete architectural solutions from conceptual sketches to construction documents. Modern, functional designs tailored to your vision and site requirements.</p>
+                    <div class="features-grid">
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Site Analysis & Planning</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> 3D Modeling & Rendering</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Construction Documentation</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Building Code Compliance</div>
+                    </div>
+                </div>
+                <div class="card service-card">
+                    <i class="fas fa-couch card-icon"></i>
+                    <h3>Interior Design</h3>
+                    <p>Sophisticated interior solutions that harmonize aesthetics, functionality, and user experience. Custom furniture, lighting, and material selections.</p>
+                    <div class="features-grid">
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Space Planning</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Material & Finish Selection</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Custom Millwork Design</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Visualization & Consultation -->
+    <section class="section " style="background: var(--grey);">
+        <div class="container">
+            <div class="grid">
+                <div class="card service-card featured" style="position: relative;">
+                    <i class="fas fa-cube card-icon"></i>
+                    <h3>3D Visualization</h3>
+                    <p>Photorealistic renderings and immersive virtual walkthroughs. Experience your project in detail before construction begins.</p>
+                    <div class="features-grid">
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Photorealistic Rendering</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> 360° Virtual Tours</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Animation & Flythroughs</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> VR Experience</div>
+                    </div>
+                </div>
+                <div class="card service-card">
+                    <i class="fas fa-handshake card-icon"></i>
+                    <h3>Planning & Consultation</h3>
+                    <p>Expert guidance through every phase of your project. From feasibility studies to construction oversight and post-occupancy evaluation.</p>
+                    <div class="features-grid">
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Feasibility Studies</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Budget Planning</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Contractor Coordination</div>
+                        <div class="feature-item"><i class="fas fa-check" style="color: var(--gold);"></i> Project Management</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process -->
+    <section class="section ">
+        <div class="container">
+            <h2 class="section-title">Our Design Process</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <i class="fas fa-lightbulb" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+                    <h3>Concept</h3>
+                    <p>Understanding your vision, site analysis, and initial concept development</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <i class="fas fa-drafting-compass" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+                    <h3>Design</h3>
+                    <p>Detailed design development, 3D modeling, and material selection</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <i class="fas fa-file-alt" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+                    <h3>Documentation</h3>
+                    <p>Construction drawings, specifications, and permit documentation</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <i class="fas fa-tools" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+                    <h3>Construction</h3>
+                    <p>Construction administration, site visits, and quality control</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Comparison -->
+    <section class="section " style="background: var(--grey);">
+        <div class="container">
+            <h2 class="section-title">Service Packages</h2>
+            <div class="grid">
+                <div class="card" style="border: 2px solid #eee; position: relative;">
+                    <h3 style="color: var(--dark-grey);">Basic Package</h3>
+                    <div style="font-size: 2.5rem; font-weight: 700; color: var(--dark-grey); margin: 1rem 0;">$</div>
+                    <p style="font-size: 1.5rem; color: var(--gold);">Starting at</p>
+                    <ul style="list-style: none; margin: 2rem 0;">
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> Concept Design</li>
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> Basic Plans</li>
+                        <li><i class="fas fa-times" style="color: #dc3545;"></i> 3D Rendering</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Get Quote</a>
+                </div>
+                <div class="card" style="border: 3px solid var(--gold); position: relative; transform: scale(1.05);">
+                    <div style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: var(--gold); color: white; padding: 5px 20px; border-radius: 20px; font-size: 0.9rem; font-weight: 600;">Most Popular</div>
+                    <h3>Premium Package</h3>
+                    <div style="font-size: 2.5rem; font-weight: 700; color: var(--gold);">$$$</div>
+                    <p style="font-size: 1.5rem; color: var(--gold);">Complete Solution</p>
+                    <ul style="list-style: none; margin: 2rem 0;">
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> Full Architectural Design</li>
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> Interior Design</li>
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> 3D Visualization</li>
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> Project Management</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Start Project</a>
+                </div>
+                <div class="card" style="border: 2px solid #eee;">
+                    <h3 style="color: var(--dark-grey);">Enterprise</h3>
+                    <div style="font-size: 2.5rem; font-weight: 700; color: var(--dark-grey);">Custom</div>
+                    <p style="font-size: 1.5rem; color: var(--gold);">Large Scale</p>
+                    <ul style="list-style: none; margin: 2rem 0;">
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> Full Service Package</li>
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> Dedicated Team</li>
+                        <li><i class="fas fa-check" style="color: var(--gold);"></i> Ongoing Support</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section ">
+        <div class="container" style="text-align: center; max-width: 700px; margin: 0 auto;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Ready to Transform Your Space?</h2>
+            <p style="font-size: 1.2rem; color: var(--dark-grey); margin-bottom: 2.5rem; line-height: 1.7;">
+                Contact us for a free consultation. Let's discuss your project requirements and create a custom proposal tailored to your vision and budget.
+            </p>
+            <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary" style="padding: 18px 40px;">Free Consultation</a>
+                <a href="projects.html" class="btn btn-secondary" style="padding: 18px 40px;">View Our Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Prime Architecture</h3>
+                    <p>Complete architectural solutions from concept to completion with 15+ years of excellence.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Services</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="#" style="color: #ccc; text-decoration: none;">Architectural Design</a></li>
+                        <li><a href="#" style="color: #ccc; text-decoration: none;">Interior Design</a></li>
+                        <li><a href="#" style="color: #ccc; text-decoration: none;">3D Visualization</a></li>
+                        <li><a href="#" style="color: #ccc; text-decoration: none;">Consultation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Architecture St<br>Design City, DC 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@primearchitecture.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prime Architecture And Design. Professional Architecture Services.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                navbar.style.boxShadow = '0 4px 30px rgba(0,0,0,0.15)';
+            } else {
+                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
+            }
+        });
+
+        //

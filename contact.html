@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Prime Architecture And Design</title>
+    <meta name="description" content="Contact Prime Architecture And Design for architectural consultations, project inquiries, and free initial consultations.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-hero { 
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1558618048-6f1c98d555b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover !important; 
+        }
+        .contact-content { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+        .contact-info h3 { color: var(--gold); margin-bottom: 1.5rem; font-size: 1.5rem; }
+        .contact-item { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; padding: 1.5rem; background: #f8f9fa; border-radius: 15px; transition: all 0.3s ease; }
+        .contact-item:hover { transform: translateX(10px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .contact-item i { width: 50px; height: 50px; background: var(--gold); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
+        .contact-form { background: white; padding: 3rem; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.1); }
+        .form-group { margin-bottom: 1.8rem; }
+        .form-group input, .form-group textarea, .form-group select { 
+            width: 100%; padding: 18px 20px; border: 2px solid #e9ecef; border-radius: 12px; 
+            font-family: inherit; font-size: 1rem; transition: all 0.3s ease; 
+        }
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus { 
+            outline: none; border-color: var(--gold); box-shadow: 0 0 0 4px rgba(212, 160, 23, 0.1); 
+        }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        textarea { resize: vertical; min-height: 150px; }
+        .submit-btn { background: var(--gold); color: white; padding: 20px 40px; font-size: 1.1rem; font-weight: 600; border: none; border-radius: 50px; cursor: pointer; transition: all 0.3s ease; width: 100%; }
+        .submit-btn:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(212, 160, 23, 0.4); }
+        .submit-btn.loading { opacity: 0.7; cursor: not-allowed; }
+        .success-message, .error-message { padding: 1rem 1.5rem; margin-bottom: 1.5rem; border-radius: 10px; text-align: center; display: none; }
+        .success-message { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .error-message { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        #map { height: 400px; width: 100%; border-radius: 20px; margin-top: 1.5rem; box-shadow: 0 20px 60px rgba(0,0,0,0.1); }
+        @media (max-width: 768px) { .contact-content { grid-template-columns: 1fr; gap: 3rem; } .form-row { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Prime Architecture</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero contact-hero">
+        <div class="hero-content">
+            <h1>Get In Touch</h1>
+            <p>Ready to start your project? Send us a message and we'll respond within 24 hours with a personalized consultation proposal.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section reveal">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3><i class="fas fa-phone"></i> Let's Talk About Your Project</h3>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Architecture Street<br>Design City, DC 12345</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@primearchitecture.com<br>projects@primearchitecture.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps -->
+                    <div id="map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.146815985614!2d-73.98731968459257!3d40.74844797932859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b311746f%3A0xd134e199a405a163!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1699999999999!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; border-radius: 20px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 style="text-align: center; margin-bottom: 2rem; color: var(--black);"><i class="fas fa-paper-plane"></i> Send us a Message</h3>
+                    
+                    <div id="success-message" class="success-message">Thank you! Your message has been sent successfully. We'll get back to you within 24 hours.</div>
+                    <div id="error-message" class="error-message">Oops! Something went wrong. Please try again or call us directly.</div>
+
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Full Name *" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email *" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                            </div>
+                            <div class="form-group">
+                                <select id="service" name="service" required>
+                                    <option value="">Select Service *</option>
+                                    <option value="architectural">Architectural Design</option>
+                                    <option value="interior">Interior Design</option>
+                                    <option value="visualization">3D Visualization</option>
+                                    <option value="consultation">Consultation</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="project-type" name="project-type" placeholder="Project Type (Residential/Commercial/Renovation)">
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Tell us about your project, timeline, and budget expectations *" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submit-btn">
+                            <span id="btn-text">Send Message</span>
+                            <span id="btn-loading" style="display: none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Availability -->
+    <section class="section reveal" style="background: var(--grey);">
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <h2 class="section-title">Schedule Your Consultation</h2>
+                <p style="font-size: 1.2rem; color: var(--dark-grey); margin-bottom: 2rem;">
+                    Free 30-minute consultations available. Discuss your project requirements and get expert advice from our architects.
+                </p>
+                <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; font-size: 1.1rem;">
+                    <div style="text-align: center;">
+                        <i class="fas fa-calendar-check" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+                        <div><strong>Book Appointment</strong></div>
+                        <div>Available this week</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <i class="fas fa-file-invoice-dollar" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+                        <div><strong>Free Quote</strong></div>
+                        <div>No obligation</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <i class="fas fa-clock" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+                        <div><strong>24hr Response</strong></div>
+                        <div>Guaranteed reply</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Prime Architecture</h3>
+                    <p>Ready to discuss your project? We're here to help bring your vision to life.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="index.html" style="color: #ccc; text-decoration: none;">Home</a></li>
+                        <li><a href="about.html" style="color: #ccc; text-decoration: none;">About</a></li>
+                        <li><a href="services.html" style="color: #ccc; text-decoration: none;">Services</a></li>
+                        <li><a href="projects.html" style="color: #ccc; text-decoration: none;">Projects</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Office</h3>
+                    <p><i class="fas fa-map-marker-alt"></i><br>123 Architecture St<br>Design City, DC 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@primearchitecture.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prime Architecture And Design. All inquiries welcome | Professional service guaranteed.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => navMenu.classList.toggle('active'));
+
+        // Form submission
+        const form = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const btnText = document.getElementById('btn-text');
+        const btnLoading = document.getElementById('btn-loading');
+        const successMsg = document.getElementById('success-message');
+        const errorMsg = document.getElementById('error-message');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Show loading
+            submitBtn.classList.add('loading');
+            btnText.style.display = 'none';
+            btnLoading.style.display = 'inline';
+            
+            // Simulate form submission
+            try {
+                // Here you would typically send data to a backend
+                await new Promise(resolve => setTimeout(resolve, 2000));
+                
+                // Show success
+                successMsg.style.display = 'block';
+                errorMsg.style.display = 'none';
+                form.reset();
+                
+                // Scroll to success message
+                successMsg.scrollIntoView({ behavior: 'smooth' });
+                
+            } catch (error) {
+                errorMsg.style.display = 'block';
+                successMsg.style.display = 'none';
+            } finally {
+                // Reset button
+                submitBtn.classList.remove('loading');
+                btnText.style.display = 'inline';
+                btnLoading.style.display = 'none';
+            }
+        });
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                navbar.style.boxShadow = '0 4px 30px rgba(0,0,0,0.15)';
+            } else {
+                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // Form validation enhancement
+        const inputs = form.querySelectorAll('input[required], textarea[required], select[required]');
+        inputs.forEach(input => {
+            input.addEventListener('blur', () => {
+                if (input.value.trim() === '') {
+                    input.style.borderColor = '#dc3545';
+                } else {
+                    input.style.borderColor = '#e9ecef';
+                }
+            });
+        });
+    </script>
+</head>
+</html>
